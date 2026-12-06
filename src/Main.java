@@ -1,10 +1,40 @@
 
-import java.util.Arrays;
-import java.util.List;
+import java.util.*;
 
 public class Main {
     public static void main(String[] args) {
-        oneOnOneForOOPs();
+//        oneOnOneForOOPs();
+
+
+        int[] arr = {3,4,5,6,7,4,5,1,5};
+        Map<Integer, Integer> map = new HashMap<>();
+        Integer maxFreq = null;
+        for(int i=0;i<arr.length;i++) {
+
+            Integer currentFreq = map.getOrDefault(Integer.valueOf(arr[i]), 0);
+            map.put(Integer.valueOf(arr[i]), currentFreq + 1);
+
+            if(maxFreq == null || currentFreq + 1 > maxFreq) {
+                maxFreq = currentFreq + 1;
+            }
+        }
+
+
+        Set<Integer> mostFrequentlyOccuringElemets = new HashSet<>();
+
+        if (maxFreq.equals(null)) {
+            System.out.println("Empty Array");
+        } else {
+            for (int i = 0; i < arr.length; i++) {
+                if (maxFreq.equals(map.get(Integer.valueOf(arr[i])))) {
+                    mostFrequentlyOccuringElemets.add(Integer.valueOf(arr[i]));
+                }
+            }
+        }
+
+        System.out.print("Most Frequently Occuring Element: " + mostFrequentlyOccuringElemets);
+
+
     }
 
     private static void oneOnOneForOOPs() {
