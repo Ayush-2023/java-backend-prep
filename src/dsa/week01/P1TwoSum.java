@@ -9,8 +9,7 @@ import java.util.*;
  */
 
 public class P1TwoSum  {
-    public int[] twoSum(int[] nums, int target) throws IllegalArgumentException {
-        int[] solution = new int[2];
+    public int[] twoSum(int[] nums, int target) {
         Map<Integer, Integer> positions = new HashMap<>();
         for (int i = 0; i < nums.length; i++) {
             Integer targetPosition = positions.get(target - nums[i]);
