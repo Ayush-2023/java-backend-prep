@@ -6,7 +6,7 @@ package dsa.week01;
  * Time: O(N)  Space: O(1)
  */
 
-public class P26RemoveDuplicatedFromSortedArray {
+public class P26RemoveDuplicatesFromSortedArray {
     public int removeDuplicates(int[] nums) {
         int cur = 0;
         for (int i = 0; i < nums.length; i++) {
