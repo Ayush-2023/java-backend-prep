@@ -6,7 +6,7 @@ package dsa.week01;
  * Time: O(N)  Space: O(1)
  */
 
-public class P21BestTimeToBuyAndSellStock {
+public class P121BestTimeToBuyAndSellStock {
 
     public int maxProfit(int[] prices) {
         int profit = 0, cheapestCost = Integer.MAX_VALUE;
