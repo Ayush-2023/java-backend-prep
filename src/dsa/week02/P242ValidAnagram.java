@@ -1,4 +1,4 @@
-package dsa.week01;
+package dsa.week02;
 
 /**
  * 242. Valid Anagram
