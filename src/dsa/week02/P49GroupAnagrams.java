@@ -19,25 +19,12 @@ public class P49GroupAnagrams {
                 StringBuilder temp = new StringBuilder();
                 for(int i=0;i<26;i++) {
                     for(int j=0;j<freq[i];j++){
-                        temp.append(i+'a');
+                        temp.append((char) (i + 'a'));
                     }
                 }
                 String key = temp.toString();
-                List<String> list = map.get(key);
-                if(list != null) {
-                    list.add(str);
-                } else {
-                    List<String> newList = new ArrayList<String>();
-                    newList.add(str);
-
-                    map.put(key, newList);
-                }
+                map.computeIfAbsent(key, k -> new ArrayList<>()).add(str);
             }
-            List<List<String>> solution = new ArrayList<List<String>>();
-            for(String key: map.keySet()) {
-
-                solution.add(map.get(key));
-            }
-            return solution;
+            return new ArrayList<>(map.values());
         }
 }
