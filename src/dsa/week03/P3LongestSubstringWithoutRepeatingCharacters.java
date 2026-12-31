@@ -7,7 +7,7 @@ package dsa.week03;
  */
 
 
-public class L3LongestSubstringWithoutRepeatingCharacters {
+public class P3LongestSubstringWithoutRepeatingCharacters {
     public int lengthOfLongestSubstring(String s) {
         int[] freq = new int[128];
         int sol = 0;
