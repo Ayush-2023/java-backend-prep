@@ -1,5 +1,11 @@
 package dsa.week03;
 
+/**
+ * 206. Reverse Linked List
+ * https://leetcode.com/problems/reverse-linked-list/
+ * Time: O(N)  Space: O(1)
+ */
+
 public class P206ReverseLinkedList {
 
     public ListNode reverseList(ListNode head) {
