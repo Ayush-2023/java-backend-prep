@@ -2,7 +2,7 @@ package dsa.week03;
 
 /**
  * 141. Linked List Cycle
- * http://leetcode.com/problems/linked-list-cycle/
+ * https://leetcode.com/problems/linked-list-cycle/
  * Time: O(N)  Space: O(1)
  */
 
