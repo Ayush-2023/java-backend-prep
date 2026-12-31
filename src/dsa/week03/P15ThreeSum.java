@@ -4,7 +4,7 @@ import java.util.*;
 
 /**
  * 15. 3Sum
- * https://leetcode.com/problems/3sum/description/
+ * https://leetcode.com/problems/3sum/
  * Time: O(N^2)  Space: O(1)
  */
 
