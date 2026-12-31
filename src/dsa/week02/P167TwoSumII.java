@@ -43,7 +43,7 @@ public class P167TwoSumII {
         return sol;
     }
 
-    // Time: O(N)  Space: O(N * Log(N))
+    // Time: O(N * Log(N))  Space: O(1)
     public int[] twoSumV3(int[] numbers, int target) {
         int[] sol = new int[2];
         for (int i = 0; i < numbers.length; i++) {
