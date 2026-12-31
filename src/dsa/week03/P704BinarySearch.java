@@ -3,7 +3,7 @@ package dsa.week03;
 /**
  * 704. Binary Search
  * https://leetcode.com/problems/binary-search/
- * Time: O(Log(N)  Space: O(1)
+ * Time: O(Log(N))  Space: O(1)
  */
 
 public class P704BinarySearch {
@@ -23,4 +23,6 @@ public class P704BinarySearch {
         }
         return -1;
     }
+
+
 }
