@@ -19,7 +19,7 @@ public class P125ValidPalindrome {
                 end--;
                 continue;
             }
-            if(s.charAt(start) != s.charAt(end)) {
+            if(Character.toLowerCase(s.charAt(start)) != Character.toLowerCase(s.charAt(end))) {
                 return false;
             }
             start++;
