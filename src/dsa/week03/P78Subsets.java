@@ -8,7 +8,7 @@ import java.util.ArrayList;
 /**
  * 78. Subsets
  * https://leetcode.com/problems/subsets/
- * Time: O(N * 2^N)  Space: O(2^N)
+ * Time: O(N * 2^N)  Space: O(N * 2^N) [N space for Stack]
  */
 
 
