@@ -6,6 +6,7 @@ import java.util.ArrayDeque;
 /**
  * 155. Min Stack
  * https://leetcode.com/problems/min-stack/
+ * Time: O(N)  Space: O(N) where N = number of operations
  */
 
 public class P155MinStack {

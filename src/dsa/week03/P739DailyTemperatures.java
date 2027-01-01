@@ -17,9 +17,7 @@ public class P739DailyTemperatures {
             while((!stack.isEmpty()) && (temperatures[stack.peek()] <= temperatures[i])) {
                 stack.pop();
             }
-            if(stack.isEmpty()) {
-                sol[i] = 0;
-            } else {
+            if(!stack.isEmpty()) {
                 sol[i] = stack.peek() - i;
             }
             stack.push(i);
